@@ -57,3 +57,4 @@ php artisan test
 ## Database setup note
 
 The committed project and task migrations currently create only the `id` and timestamp columns. They do not create the fields used by project and task features, so running migrations against a new database is not sufficient to use those features. The migrations need to be completed before a fresh local setup can support project and task CRUD.
+Task manager web-application made using Laravel PHP
