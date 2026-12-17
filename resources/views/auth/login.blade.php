@@ -44,4 +44,13 @@
             </x-primary-button>
         </div>
     </form>
+
+    @if (Route::has('register'))
+        <p class="mt-6 text-center text-sm text-slate-600">
+            Don’t have an account?
+            <a href="{{ route('register') }}" class="font-medium text-indigo-600 underline hover:text-indigo-800 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:ring-offset-2 rounded">
+                Sign up
+            </a>
+        </p>
+    @endif
 </x-guest-layout>

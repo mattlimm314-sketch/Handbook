@@ -16,6 +16,15 @@ class RegistrationTest extends TestCase
         $response->assertStatus(200);
     }
 
+    public function test_login_screen_links_to_registration(): void
+    {
+        $response = $this->get('/login');
+
+        $response->assertOk();
+        $response->assertSee(route('register'));
+        $response->assertSee('Sign up');
+    }
+
     public function test_new_users_can_register(): void
     {
         $response = $this->post('/register', [
